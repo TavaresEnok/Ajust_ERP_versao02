@@ -78,11 +78,11 @@
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
     "prettier": "^3.9.10",
-    "prisma": "^6.19.3",
+    "prisma": "^7.10.1",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.72.1"
   },
   "dependencies": {
-    "@prisma/client": "^6.19.3"
+    "@prisma/client": "^7.10.1"
   }
 }
