@@ -128,7 +128,7 @@ jobs:
             DEPLOY_ID=${{ github.run_id }}-${{ github.run_attempt }} COMPOSE_FILE=docker-compose.staging.yml bash scripts/deploy-images.sh
 
       - name: Wait for staging to be healthy
-        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3
+        uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4.0.0
         with:
           timeout_seconds: 120
           max_attempts: 24
@@ -207,7 +207,7 @@ jobs:
             DEPLOY_ID=${{ github.run_id }}-${{ github.run_attempt }} COMPOSE_FILE=docker-compose.prod.yml bash scripts/deploy-images.sh
 
       - name: Wait for production health
-        uses: nick-fields/retry@ce71cc2ab81d554ebbe88c79ab5975992d79ba08 # v3
+        uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4.0.0
         with:
           timeout_seconds: 180
           max_attempts: 36
